@@ -52,16 +52,8 @@ You can use EDA Playground
 Support, Feature Requests and Bug Fixes
 ***************************************
 
-| Support available on `EDA Playground forum <https://groups.google.com/forum/#!forum/eda-playground>`_
-| Or open a bug here: https://github.com/edaplayground/eda-playground/issues (requires GitHub account).
+The best way to get support is to email `support@edaplayground.com <mailto:support@edaplayground.com>`_.
 
-*********************
-News and Site Updates
-*********************
-New features are frequently being added to EDA Playground. Follow the updates on your favorite social media site:
-
-* `@EDAPlayground on Twitter <https://twitter.com/edaplayground>`_
-* `EDA Playground on Facebook <https://facebook.com/edaplayground>`_
 
 *******
 Credits
