@@ -18,7 +18,7 @@ TL;DR
 With no `run.do` script
 -----------------------
 
-If your design is in the `design.vhd` (eg `https://www.edaplayground.com/x/3Zs<https://www.edaplayground.com/x/3Zs>`_) or `design.sv` (eg `https://www.edaplayground.com/x/B<https://www.edaplayground.com/x/B>`_) tab, you don't need an Tcl script. Just click run. 
+If your design is in the `design.vhd` (eg `https://www.edaplayground.com/x/3Zs <https://www.edaplayground.com/x/3Zs>`_) or `design.sv` (eg `https://www.edaplayground.com/x/B <https://www.edaplayground.com/x/B>`_) tab, you don't need an Tcl script. Just click run. 
 
 With a `run.do` script
 -----------------------
@@ -28,4 +28,4 @@ Write a short Tcl script to compile your design (call it `run.do`) and output a 
 "Technology" Schematic
 ======================
 
-You need a `run.do` script. Arrange it so your design outputs a file called `precsion.v` (eg `https://www.edaplayground.com/x/Gm_T<https://www.edaplayground.com/x/Gm_T>`_).
+You need a `run.do` script. Arrange it so your design outputs a file called `precsion.v` (eg `https://www.edaplayground.com/x/Gm_T <https://www.edaplayground.com/x/Gm_T>`_).
