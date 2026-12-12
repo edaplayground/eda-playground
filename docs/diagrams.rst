@@ -25,7 +25,7 @@ If your design is in the `design.vhd` (eg `https://www.edaplayground.com/x/3Zs <
 With a `run.do` script
 -----------------------
 
-Write a short Tcl script to compile (not synthesize) your design (call it `run.do`) and output a file called `precsion.v` (eg `https://www.edaplayground.com/x/dHb8<https://www.edaplayground.com/x/dHb8>`_). 
+Write a short Tcl script to compile (not synthesize) your design (call it `run.do`) and output a file called `precsion.v` (eg `https://www.edaplayground.com/x/dHb8 <https://www.edaplayground.com/x/dHb8>`_). 
 
 "Technology" Schematic
 ======================
